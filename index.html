@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veltrix | Engineered for the Future</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Veltrix futuristic luxury sneaker brand website with immersive animations and cyberpunk design." />
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-brand">VELTRIX</div>
+      <div class="loader-ring"></div>
+    </div>
+  </div>
+
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <header class="topbar">
+    <div class="nav-inner container">
+      <a href="#home" class="brand">
+        <span class="brand-mark">V</span>
+        <span>Veltrix</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#featured" class="nav-link">Collection</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#showcase" class="nav-link">Featured</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="sound-toggle" id="soundToggle">Sound: ON</button>
+        <a href="#cart" class="cart-link" aria-label="Cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM7.5 16.5H19a1 1 0 0 0 .98-.8l1.8-9A1 1 0 0 0 20.8 5.5H5.22l-.2-1A1 1 0 0 0 4.04 3.5H1.5v2h1.8l2.7 13.24a1 1 0 0 0 .98.76H19v-2H5.92l-.42-2.08Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="glow-line glow-1"></div>
+        <div class="glow-line glow-2"></div>
+        <div class="glow-line glow-3"></div>
+        <div class="particle-area" id="particleArea"></div>
+        <div class="hero-grid"></div>
+      </div>
+      <div class="hero-content container">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">FUTURISTIC LUXURY</p>
+          <h1>VELTRIX</h1>
+          <p class="hero-description">Engineered for the future. A premium streetwear experience that blends advanced tech with cinematic luxury.</p>
+          <div class="hero-actions">
+            <a href="#featured" class="btn btn-primary">Explore the Collection</a>
+            <a href="#showcase" class="btn btn-outline">View Showcase</a>
+          </div>
+        </div>
+        <div class="hero-visual" data-reveal>
+          <div class="sneaker-stage" id="sneakerStage">
+            <div class="sneaker-shadow"></div>
+            <div class="sneaker-shell">
+              <img class="hero-sneaker-image" src="img/shoe.svg" alt="Veltrix sneaker" />
+              <div class="sneaker-panel panel-1"></div>
+              <div class="sneaker-panel panel-2"></div>
+              <div class="sneaker-panel panel-3"></div>
+              <div class="sneaker-panel panel-4"></div>
+              <div class="sneaker-lace"></div>
+              <div class="sneaker-logo">V</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured section-pad" id="featured">
+      <div class="section-heading" data-reveal>
+        <span>Featured Sneakers</span>
+        <h2>Premium drops built for the future.</h2>
+      </div>
+      <div class="featured-grid">
+        <article class="sneaker-card" data-title="Veltrix Phantom X" data-price="$360" data-reveal>
+          <div class="card-glow"></div>
+          <div class="card-image"><img class="card-shoe-image" src="img/shoe-phantom.svg" alt="Veltrix Phantom X sneaker" /></div>
+          <div class="card-copy">
+            <h3>Veltrix Phantom X</h3>
+            <p>Hyperlight silhouette with chrome accents and intelligent cushioning.</p>
+            <div class="card-meta">
+              <span class="price">$360</span>
+              <button class="btn btn-small">Quick View</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="sneaker-card" data-title="Veltrix Supernova" data-price="$420" data-reveal>
+          <div class="card-glow"></div>
+          <div class="card-image card-image-2"><img class="card-shoe-image" src="img/shoe-supernova.svg" alt="Veltrix Supernova sneaker" /></div>
+          <div class="card-copy">
+            <h3>Veltrix Supernova</h3>
+            <p>Illuminated midsole geometry with gravity-defying control.</p>
+            <div class="card-meta">
+              <span class="price">$420</span>
+              <button class="btn btn-small">Quick View</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="sneaker-card" data-title="Veltrix Obsidian" data-price="$340" data-reveal>
+          <div class="card-glow"></div>
+          <div class="card-image card-image-3"><img class="card-shoe-image" src="img/shoe-obsidian.svg" alt="Veltrix Obsidian sneaker" /></div>
+          <div class="card-copy">
+            <h3>Veltrix Obsidian</h3>
+            <p>Stealth matte design with reflective neon tech lines.</p>
+            <div class="card-meta">
+              <span class="price">$340</span>
+              <button class="btn btn-small">Quick View</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="sneaker-card" data-title="Veltrix AeroPulse" data-price="$390" data-reveal>
+          <div class="card-glow"></div>
+          <div class="card-image card-image-4"><img class="card-shoe-image" src="img/shoe-aeropulse.svg" alt="Veltrix AeroPulse sneaker" /></div>
+          <div class="card-copy">
+            <h3>Veltrix AeroPulse</h3>
+            <p>Adaptive flow cushioning with aerodynamic edge details.</p>
+            <div class="card-meta">
+              <span class="price">$390</span>
+              <button class="btn btn-small">Quick View</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="container about-grid">
+        <div class="about-copy" data-reveal>
+          <span>About Veltrix</span>
+          <h2>Engineered movement for visionaries.</h2>
+          <p>Veltrix is not just footwear — it is engineered movement. Designed for visionaries who walk ahead of time, every pair combines futuristic aesthetics with elite comfort and street dominance.</p>
+          <div class="stats-grid">
+            <div class="stat-card"><span>10K+</span><p>Customers</p></div>
+            <div class="stat-card"><span>50+</span><p>Sneaker Drops</p></div>
+            <div class="stat-card"><span>99%</span><p>Positive Reviews</p></div>
+          </div>
+        </div>
+        <div class="about-visual" data-reveal>
+          <div class="about-panel">
+            <div class="about-light about-light-1"></div>
+            <div class="about-light about-light-2"></div>
+            <div class="about-light about-light-3"></div>
+            <img class="about-shoe-image" src="img/shoe.svg" alt="Veltrix sneaker" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase section-pad" id="showcase">
+      <div class="container showcase-grid">
+        <div class="showcase-copy" data-reveal>
+          <span>Interactive Showcase</span>
+          <h2>Watch the design respond to motion.</h2>
+          <p>Every surface, every reflection, and every edge is calibrated to react. Move the cursor across the panel to shift light, depth, and rhythm.</p>
+        </div>
+        <div class="showcase-panel" id="showcasePanel" data-reveal>
+          <div class="panel-lights"></div>
+          <div class="panel-shadows"></div>
+          <div class="panel-sneaker">
+            <div class="panel-shell"></div>
+            <div class="panel-glow"></div>
+            <div class="panel-details"></div>
+          </div>
+          <div class="panel-caption">Veltrix AeroPulse</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section-pad" id="testimonials">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span>Testimonials</span>
+          <h2>What pioneers say about Veltrix.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <div class="testimonial-card" data-reveal>
+            <p>"The energy of these shoes is insane. They feel like future tech packed into a luxury sneaker."</p>
+            <h3>Nova L.</h3>
+            <span>Visual Artist</span>
+          </div>
+          <div class="testimonial-card" data-reveal>
+            <p>"Veltrix transformed my rotation. Every step feels crisp, light, and powerful."</p>
+            <h3>Arin K.</h3>
+            <span>Creative Director</span>
+          </div>
+          <div class="testimonial-card" data-reveal>
+            <p>"A perfect blend of streetwear style and premium performance. The glow details are next level."</p>
+            <h3>Jules M.</h3>
+            <span>Fashion Curator</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter section-pad" id="contact">
+      <div class="container newsletter-panel" data-reveal>
+        <div>
+          <span>Stay in Motion</span>
+          <h2>Subscribe for exclusive drops and future releases.</h2>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" aria-label="Email address" required />
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-mark">V</span>
+        <div>
+          <p>Veltrix</p>
+          <small>Engineered movement for the future.</small>
+        </div>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Twitter">TW</a>
+        <a href="#" aria-label="TikTok">TK</a>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 Veltrix. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
